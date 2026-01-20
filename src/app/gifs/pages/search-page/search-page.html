@@ -1,0 +1,17 @@
+<h2 class="text-2xl font-bold mt-5">Buscar GIFs</h2>
+<h2 class="text-sm text-gray-500">Buscar GIFs</h2>
+
+<section class="flex flex-col gap-4">
+  <input
+  type="text"
+  placeholder="Buscar gifs"
+  class="mt-3 bg-white border border-gray-300 rounded-md p-2"
+  (keyup.enter)="onSearch(txtSearch.value)"
+  #txtSearch
+  >
+</section>
+
+<section class="py-5">
+  <!-- TODO: Mostrar los GIFs de la URL -->
+  <app-gif-list [gifs]="gifs()"/>
+</section>
